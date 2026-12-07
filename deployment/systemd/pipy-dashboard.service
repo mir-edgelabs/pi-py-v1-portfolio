@@ -1,0 +1,15 @@
+[Unit]
+Description=Pi-Py Streamlit Dashboard
+After=network.target pipy.service
+Requires=pipy.service
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/pipy_deployment/app
+ExecStart=/home/pi/pipy_deployment/venv/bin/streamlit run /home/pi/pipy_deployment/app/pipy_dashboard.py --server.address 0.0.0.0 --server.port 8501
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

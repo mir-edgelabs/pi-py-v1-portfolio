@@ -1,0 +1,35 @@
+﻿# Python generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Runtime data and logs
+data/
+logs/
+commands/
+*.log
+*.csv
+!/samples/module7_telemetry.csv
+/analysis/module7/derived/
+/Pipy_Telemetrydata/
+
+# Runtime state files
+runtime_status.json
+command_request.txt
+command_status.json
+
+# Secrets and local environment
+*.env
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / OS generated files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

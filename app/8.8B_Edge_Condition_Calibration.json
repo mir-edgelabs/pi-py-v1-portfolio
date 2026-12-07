@@ -1,0 +1,14 @@
+{
+    "version": "MOD8.8_V1",
+    "calibration_rows": 217109,
+    "temp_delta_std": 0.09473201172787607,
+    "temp1_rate_mean": 0.004134789437563622,
+    "temp1_rate_std": 0.7590709966354947,
+    "temp1_std60_mean": 0.01827277435299615,
+    "temp1_std60_std": 0.012731953272614008,
+    "warning_threshold": 1.992,
+    "anomalous_threshold": 4.702,
+    "feature_z_threshold": 2.0,
+    "persistence_rows": 5,
+    "delta_session_calibration_samples": 100
+}

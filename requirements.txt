@@ -1,0 +1,5 @@
+﻿Adafruit-Blinka==9.1.0
+adafruit-circuitpython-bme280==2.6.32
+pandas==3.0.5
+streamlit==1.60.0
+streamlit-autorefresh==1.0.1

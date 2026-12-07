@@ -1,0 +1,14 @@
+[Unit]
+Description=Pi-Py Standalone Runtime
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/pipy_deployment/app
+ExecStart=/usr/bin/python3 /home/pi/pipy_deployment/app/pipy_runtime.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
